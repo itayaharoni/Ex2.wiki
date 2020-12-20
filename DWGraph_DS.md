@@ -42,7 +42,7 @@ Here is an example of how to create a graph instance and use it's variety of met
 7
 2
 1
-
+```
 When we first created the directed weighted object "graph" we it was:
 
 ![graph](https://user-images.githubusercontent.com/74153075/102719087-9689d180-42f4-11eb-890c-c209e45e33ac.jpeg)
