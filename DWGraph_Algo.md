@@ -1,0 +1,41 @@
+This class implements a set of more complicated methods on a directed weighted graph, those methods are:
+1) Copy - Creates and returns a deep copy of underlying graph of the class.
+2) isConnected - Checks if the graph is strongly connected, basically means that there is a path from every vertex in the graph
+to every other vertex.
+3) shortestPathDist - Receives a source key and a destination key of two vertices in the graph, and returns the shortest distance between them.
+4) shortestPath - Receives a source key and a destination key of two vertices in the graph, and returns the list of the nodes of the 
+shortest path between them in the same order: src -> node1 -> node2 -> .... -> dest.
+5) save & load - saves the graph of the class in a json format in the location received by the method and respectively loads a graph in a json
+format from the received location.
+6) GraphComponents - Returns the amount of connectivity components in the graph of the class.
+
+Most of those methods use private methods, we will explain the logic behind each method and how to use it.\
+
+Creating and initializing the graph of the class - this class uses the DWGraph_DS class as the graph on which it apply it's method on,
+for example let's create a simple graph:
+```
+        DWGraph_DS graph=new DWGraph_DS();
+        // Adding a vertex with the key 1 to the graph
+        graph.addNode(new NodeData(1));
+        // Adding a vertex with the key 2 to the graph
+        graph.addNode(new NodeData(2));
+        // Adding a vertex with the key 3 to the graph
+        graph.addNode(new NodeData(3));
+        // Connecting the vertices with the src key 1 and the dest key 2, with the edge weight 3
+        graph.connect(1,2,3);
+        // Connecting the vertices with the src key 2 and the dest key 3, with the edge weight 1
+        graph.connect(2,3,1);
+        // Connecting the vertices with the src key 3 and the dest key 1, with the edge weight 2
+        graph.connect(3,1,2);
+```
+The graph looks like this:
+
+![graph](https://user-images.githubusercontent.com/74153075/102719424-c3d77f00-42f6-11eb-92ae-1a5b42da689a.jpeg)
+
+And now we will initialize this graph to be the underlying graph of the DWGraph_Algo class instance:
+```
+        // Creating new DWGraph_Algo instance
+        DWGraph_Algo graph_algo=new DWGraph_Algo();
+        // Initializing the graph_algo graph to be the DWGraph_DS object "graph"
+        graph_algo.init(graph);
+        ```
