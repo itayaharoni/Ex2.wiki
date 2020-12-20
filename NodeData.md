@@ -8,7 +8,8 @@ Each node contains:
 - Tag field that will be used in more advanced algorightms for calculations.
 
 Here are some examples of how to create a vertex:
-```         // Creating new node instance with the key value 1
+```        
+        // Creating new node instance with the key value 1
         NodeData n1=new NodeData(1);
         // Creating new node instance with the key value 2
         NodeData n2 =new NodeData(2);
