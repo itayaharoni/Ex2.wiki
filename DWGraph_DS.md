@@ -38,21 +38,18 @@ Here is an example of how to create a graph instance and use it's variety of met
 
         output: 
 {"graph":{"1":{"key":1,"pos":{"x":0.0,"y":0.0,"z":0.0},"weight":0.0,"info":"","tag":-1},"2":{"key":2,"pos":{"x":0.0,"y":0.0,"z":0.0},"weight":0.0,"info":"","tag":-1},"3":{"key":3,"pos":{"x":0.0,"y":0.0,"z":0.0},"weight":0.0,"info":"","tag":-1}},"Edges":{"1":{"2":{"src":1,"dest":2,"weight":3.0,"info":"","tag":-1}},"2":{"3":{"src":2,"dest":3,"weight":1.0,"info":"","tag":-1}},"3":{"1":{"src":3,"dest":1,"weight":2.0,"info":"","tag":-1}}},"mc":6,"EdgeSize":3}
-
 {"graph":{"2":{"key":2,"pos":{"x":0.0,"y":0.0,"z":0.0},"weight":0.0,"info":"","tag":-1},"3":{"key":3,"pos":{"x":0.0,"y":0.0,"z":0.0},"weight":0.0,"info":"","tag":-1}},"Edges":{"2":{"3":{"src":2,"dest":3,"weight":1.0,"info":"","tag":-1}},"3":{}},"mc":7,"EdgeSize":1}
-
 7
 2
 1
 
 When we first created the directed weighted object "graph" we it was:
 
-<photo here>
+![graph](https://user-images.githubusercontent.com/74153075/102719087-9689d180-42f4-11eb-890c-c209e45e33ac.jpeg)
 
 and then we deleted the node with the key 1, which removed the node and all the edges to and from it:
 
-<photo here>
-
+![graph_removed_node](https://user-images.githubusercontent.com/74153075/102719094-9f7aa300-42f4-11eb-8fd0-968b994198e0.jpeg)
 
 Most of the methods of this class are quite simple, this class can support an instance of a graph that contains up to 100,000 vertices.
 There are some more complicated methods applicable on this graph, but they are implemented in the DWGraph_Algo class.
