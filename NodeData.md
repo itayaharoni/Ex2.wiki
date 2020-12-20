@@ -22,4 +22,9 @@ Here are some examples of how to create a vertex:
         n1.setWeight(1.5);
         // Changing the GeoLocation value of the vertex n1 to the 3D Point (1,2,3) 
         n1.setLocation(new GeoLocation(1,2,3));```
+
 You can imagine the vertex as the following picture:
+
+<Photo here>
+
+And that's pretty much it for this simple class.
