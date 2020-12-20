@@ -110,6 +110,47 @@ In the example above we can see the graph is strongly connected!
 
 
 **shortestPathDist**
+This method receives two integers as keys for source and dest nodes in a graph, the method iterates through the nodes of the graph changing their
+tag value to max value, then sets the tag value of the source node to 0. Adding the source node to a priority queue that sorts the nodes by their
+tag value in an ascending order. Then iterates through the first node in the priority queue neighbors. If the neighbors tag value is higher then the
+neighbor who reached them plus the weight of the edge connecting them then the method sets the neighbors tag value and adds it to the graph.
+After the process the first node in the queue is removed. When the queue is empty the method checks the tag value of the dest node, if it equals
+to max value then it means there is no path between the src and dest node so the method return -1, otherwise the function returns the tag value 
+of the said node.
+
+Here is a visual explanation of the method:
+Let's say we work on this graph the src node is 1 which marked as 'a' and the dest node is 5 which marked as 'b'.
+After the first stage of the method, all of the nodes tag values will be max value besides that of the src node - who will have the value 0:
+
+![1](https://user-images.githubusercontent.com/74153075/102720732-b7572480-42fe-11eb-9503-647435f3812d.jpeg)
+
+After the iterating through the first level neighbors and updating their tag values the graph will be:
+
+![2](https://user-images.githubusercontent.com/74153075/102720755-deadf180-42fe-11eb-92ff-0855566d54ac.jpeg)
+
+Iterating through second level neighbors:
+
+![3](https://user-images.githubusercontent.com/74153075/102720767-ef5e6780-42fe-11eb-975a-29801730dc4c.jpeg)
+
+Third level:
+
+![4](https://user-images.githubusercontent.com/74153075/102720773-fe451a00-42fe-11eb-9cd8-700a4d7cf959.jpeg)
+
+and a fast progress of the stages:
+
+![5](https://user-images.githubusercontent.com/74153075/102720794-216fc980-42ff-11eb-9437-3310cc11adcc.jpeg) 
+![6](https://user-images.githubusercontent.com/74153075/102720793-1fa60600-42ff-11eb-813e-075298c4c44a.jpeg)
+![7](https://user-images.githubusercontent.com/74153075/102720799-23d22380-42ff-11eb-9066-e2f3c683c3e7.jpeg)
+
+And after the method iterates through all of the first nodes neighbors the end result will be:
+
+![8](https://user-images.githubusercontent.com/74153075/102720796-22a0f680-42ff-11eb-9783-1ba780030372.jpeg)
+
+And so the method will return the dest node tag value which is: 20.
+
+
+**shortestPath**
+
 
 
 
