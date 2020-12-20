@@ -50,6 +50,27 @@ as the this graph. And lastly the method returns the copy graph pointer.
 
 Here is an illustration of the method and it's stages of operations. Let's say the graph of the class is this graph:
 
-This is how the copy graph should look like 
+![graphalgo](https://user-images.githubusercontent.com/74153075/102720115-07cc8300-42fb-11eb-91c8-e523a1998cc9.jpeg)
+
+This is how the copy graph will look like after the copy of the nodes:
+
+![graph_copy](https://user-images.githubusercontent.com/74153075/102720132-23d02480-42fb-11eb-8237-7e84d07f3a02.jpeg)
+
+This is how the copy grapg will look like after connecting the nodes according to the graph of the class:
+
+![graphalgo](https://user-images.githubusercontent.com/74153075/102720115-07cc8300-42fb-11eb-91c8-e523a1998cc9.jpeg)
+
+We can see the two graphs are identical!
 
 **isConnected**
+This method "grabs" a random node in the graph and iterates through it's neighbors, and throught it's neighbor's neighbors and so on...
+Each node that can be reached from the mentioned random node will be marked in the tag field. After we have traveled through all the nodes that could 
+be reached from the random node we will iterate through the entire graph and check if there is a node who wasn't marked, if there is a node that wasn't
+marked the method will return false. After that, the method calls for a private method which will reverse the entire graph, which means every edge's 
+src and dest nodes will be switched by each other. After that we will "grab" the **same random node!** And go through a similiar process as before
+and afterwards checking if there was a node who wasn't reached. If all nodes were reached - then the graph is strongly connected.
+
+Here is a visual example of the method's course of action:
+
+
+
