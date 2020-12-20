@@ -8,7 +8,7 @@ Each node contains:
 - Tag field that will be used in more advanced algorightms for calculations.
 
 Here are some examples of how to create a vertex:
-```        // Creating new node instance with the key value 1
+```         // Creating new node instance with the key value 1
         NodeData n1=new NodeData(1);
         // Creating new node instance with the key value 2
         NodeData n2 =new NodeData(2);
@@ -20,8 +20,13 @@ Here are some examples of how to create a vertex:
         n1.setInfo("Hello Wiki Readers");
         // Changing the weight value of the vertex n1 to the double value 1.5
         n1.setWeight(1.5);
-        // Changing the GeoLocation value of the vertex n1 to the 3D Point (1,2,3) 
-        n1.setLocation(new GeoLocation(1,2,3));```
+        // Changing the GeoLocation value of the vertex n1 to the 3D Point (1,2,3)
+        n1.setLocation(new GeoLocation(1,2,3));
+        // Printing the node n1
+        System.out.println(n1);
+output: {"key":1,"pos":{"x":1.0,"y":2.0,"z":3.0},"weight":1.5,"info":"Hello Wiki Readers","tag":1}
+
+```
 
 You can imagine the vertex as the following picture:
 
