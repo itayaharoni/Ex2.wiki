@@ -38,4 +38,18 @@ And now we will initialize this graph to be the underlying graph of the DWGraph_
         DWGraph_Algo graph_algo=new DWGraph_Algo();
         // Initializing the graph_algo graph to be the DWGraph_DS object "graph"
         graph_algo.init(graph);
-        ```
+```
+After the init() command, the graph_algo points to the graph objects, and every method we will aply on the graph_algo will be
+implemented on the DWGraph_DS instance "graph".
+
+**Copy**
+This method creates a new DWGraph_DS instance- "copy", iterates through this graph (the graph of the class) and deep copy it's nodes to
+the new graph instance "copy" using the copy constructor of the nodes. After the copy of the nodes is done, the copy of the edges is being done.
+By iterating through the graph and then iterates through each node's group of edges, the nodes of the copy graph are being connected identically
+as the this graph. And lastly the method returns the copy graph pointer.
+
+Here is an illustration of the method and it's stages of operations. Let's say the graph of the class is this graph:
+
+This is how the copy graph should look like 
+
+**isConnected**
