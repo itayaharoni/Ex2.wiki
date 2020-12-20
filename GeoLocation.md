@@ -22,7 +22,6 @@ Here is an example of how to create an instance of GeoLocation and use it's very
 
 You can imagine the GeoLocation instances as a point in a 3D dimension, let's picture the points geo2 and geo3 as mentioned above:
 
-<photo here>
-
+![GeoLocation](https://user-images.githubusercontent.com/74153075/102718520-3cd3d800-42f1-11eb-95c0-62550525ddbc.jpeg)
 
 This is a simple class with no complicated methods, the purpose of this class is to give a location to an object.
