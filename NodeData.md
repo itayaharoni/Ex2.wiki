@@ -25,7 +25,8 @@ Here are some examples of how to create a vertex:
         n1.setLocation(new GeoLocation(1,2,3));
         // Printing the node n1
         System.out.println(n1);
-output: {"key":1,"pos":{"x":1.0,"y":2.0,"z":3.0},"weight":1.5,"info":"Hello Wiki Readers","tag":1}
+
+        output: {"key":1,"pos":{"x":1.0,"y":2.0,"z":3.0},"weight":1.5,"info":"Hello Wiki Readers","tag":1}
 
 ```
 
