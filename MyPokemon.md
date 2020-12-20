@@ -25,3 +25,9 @@ Example of json string of a pokemon from the server:
 {"_value":1.5,"_type":1,"_pos":{"_x":1.0,"_y":1.0,"_z":1.0},"chase":-1,"key":0}
 
 ```
+
+
+Hello from Pickachu! ~ See you in the game ~
+
+![Pokemon](https://user-images.githubusercontent.com/74153075/102722736-d27c6100-430b-11eb-8823-a0ac7f5be42a.jpeg)
+
