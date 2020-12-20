@@ -72,5 +72,47 @@ and afterwards checking if there was a node who wasn't reached. If all nodes wer
 
 Here is a visual example of the method's course of action:
 
+Let's look at this graph and implement the isConnected method on it:
+
+![1](https://user-images.githubusercontent.com/74153075/102720358-870e8680-42fc-11eb-9295-3ba3d925a199.jpeg)
+
+Let's assume the random node that was grabbed is the node with the key 1:
+
+![2](https://user-images.githubusercontent.com/74153075/102720376-97befc80-42fc-11eb-83c8-837db8e9776e.jpeg)
+
+Then we iterate through his first neighbors and mark them:
+
+![3](https://user-images.githubusercontent.com/74153075/102720387-a6a5af00-42fc-11eb-8d9b-081ae3d2cc3f.jpeg)
+
+And then through his second level neighbors and mark them as well:
+
+![4](https://user-images.githubusercontent.com/74153075/102720394-b6bd8e80-42fc-11eb-9711-0e29cb99af57.jpeg)
+
+Finally we marked all the nodes, and now we will call for the reverse graph method which will return us this graph (same graph with reverse edges):
+
+![5](https://user-images.githubusercontent.com/74153075/102720420-ea001d80-42fc-11eb-9406-2687e7e97b31.jpeg)
+
+Grabbing the same node with the key value 1:
+
+![6](https://user-images.githubusercontent.com/74153075/102720428-f7b5a300-42fc-11eb-86e8-1afa34a00fba.jpeg)
+
+Iterating through his first level neighbors:
+
+![7](https://user-images.githubusercontent.com/74153075/102720467-30557c80-42fd-11eb-8066-0092ccaa0896.jpeg)
+
+Iterating through his second level neighbors:
+
+![8](https://user-images.githubusercontent.com/74153075/102720458-259ae780-42fd-11eb-8088-10d8993504e2.jpeg)
+
+And finally tagging all of it's neighbors.
+
+In the example above we can see the graph is strongly connected!
+
+
+**shortestPathDist**
+
+
+
+
 
 
