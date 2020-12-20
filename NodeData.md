@@ -32,6 +32,6 @@ Here are some examples of how to create a vertex:
 
 You can imagine the vertex n1 as the following picture:
 
-<Photo here>
+![Node n1](https://ibb.co/xLP1yWk)
 
 And that's pretty much it for this simple class.
