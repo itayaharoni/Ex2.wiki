@@ -30,7 +30,7 @@ Here are some examples of how to create a vertex:
 
 ```
 
-You can imagine the vertex as the following picture:
+You can imagine the vertex n1 as the following picture:
 
 <Photo here>
 
